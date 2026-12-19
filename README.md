@@ -6,6 +6,6 @@
 ![](https://streak-stats.demolab.com/?user=priyanshii-codes&theme=blue_navy&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=priyanshii-codes&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-**priyanshii-codes/priyanshii-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 
